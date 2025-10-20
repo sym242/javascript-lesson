@@ -91,9 +91,47 @@ function remainder(x, y) {
 let result = remainder(5, 3);
 console.log('5 ÷ 3 の余りは ' + result + ' です。');
 
-function foo() {
-  let x = 1;
-}
-console.log(x);
+
 //変数xは関数foo内だけスコープが有効であり、関数fooの中でしか参照できません。
 //関数fooの外で使おうとしても参照できず、x is not defined というエラーが出力されます。
+
+
+
+let random = Math.floor(Math.random() * 9) + 1;
+console.log('random => ', random);
+
+setTimeout(function() {
+  console.log("Hello World!");
+}, 3000);
+
+
+let num = 3; 
+if (num > 0) {
+  console.log(num + " is greater than 0");
+} else if (num < 0) {
+  console.log(num + " is less than 0");
+} else {
+  console.log(num + " is 0");
+}
+
+let numbers = [];
+for (let i = 0; i < 100; i++) {
+  numbers[i] = i;
+}
+console.log(numbers);
+
+let mixed = [4, '2', 5, '8', '9', 0, 1];
+
+for (let i = 0; i < mixed.length; i++) {
+  let num = mixed[i];
+
+  if (typeof num === 'number') {
+    if (num % 2 === 0) {
+      console.log('even');
+    } else {
+      console.log('odd');
+    }
+  } else {
+    console.log('number');
+  }
+}
